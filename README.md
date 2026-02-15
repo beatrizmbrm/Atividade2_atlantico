@@ -80,10 +80,10 @@ outliers = df[(df['coluna'] < limite_inferior) | (df['coluna'] > limite_superior
 
 import pandas as pd
 
-# Empilhar linhas
+ Empilhar linhas
 df_final = pd.concat([df1, df2], axis=0)
 
-# Empilhar colunas
+Empilhar colunas
 df_final_colunas = pd.concat([df1, df2], axis=1)
 
 
@@ -101,10 +101,10 @@ df.head()
 
 9. Utilizando pandas, como selecionar uma coluna específica e filtrar linhas em um DataFrame com base em uma condição?
 
-# Selecionar coluna
+selecionar coluna
 df['coluna']
 
-# Filtrar linhas com condição
+filtrar linhas com condição
 df_filtrado = df[df['idade'] > 18]
 
 
@@ -112,11 +112,11 @@ df_filtrado = df[df['idade'] > 18]
 
 10. Utilizando pandas, como lidar com valores ausentes (NaN) em um DataFrame?
 
-# Verificar valores nulos
+Verificar valores nulos
 df.isnull().sum()
 
-# Remover valores nulos
+Remover valores nulos
 df.dropna()
 
-# Preencher valores nulos
+Preencher valores nulos
 df['coluna'].fillna(df['coluna'].mean(), inplace=True)
