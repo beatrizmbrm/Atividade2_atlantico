@@ -1,4 +1,4 @@
-ATIV-02 – Algoritmos em Python e Análise de Dados
+ATIV-02 – Algoritmos Básicos em Python e Análise de Dados
 
 1. Escreva uma função que receba uma lista de números e retorne outra lista com os números ímpares.
 
@@ -85,8 +85,6 @@ df_final = pd.concat([df1, df2], axis=0)
 
 # Empilhar colunas
 df_final_colunas = pd.concat([df1, df2], axis=1)
-
-Quando há colunas diferentes, o pandas preenche os valores ausentes com NaN.
 
 
 ---
